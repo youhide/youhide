@@ -26,7 +26,7 @@
 
 <a href="https://github.com/youhide/hideBoot"><img alt="hideBoot (Rust) — A UEFI boot manager with boot counting and automatic fallback" src="https://raw.githubusercontent.com/youhide/youhide/main/assets/projects/hideboot.svg?v=c1e4f808" width="100%"/></a>
 
-<a href="https://github.com/youhide/OpenShard"><img alt="OpenShard (Rust) — Modern open-source MMORPG server engine, compatible with classic Ultima Online clients" src="https://raw.githubusercontent.com/youhide/youhide/main/assets/projects/openshard.svg?v=60a0d079" width="100%"/></a>
+<a href="https://github.com/youhide/OpenShard"><img alt="OpenShard (Rust) — Modern open-source MMORPG server engine, compatible with classic Ultima Online clients" src="https://raw.githubusercontent.com/youhide/youhide/main/assets/projects/openshard.svg?v=0e737d4d" width="100%"/></a>
 
 <a href="https://github.com/youhide/ChainChaos"><img alt="ChainChaos (Rust) — Blockchain-aware JSON-RPC chaos testing proxy for EVM applications" src="https://raw.githubusercontent.com/youhide/youhide/main/assets/projects/chainchaos.svg?v=c4c07f1d" width="100%"/></a>
 
@@ -66,11 +66,11 @@
 
 <img alt="" src="https://raw.githubusercontent.com/youhide/youhide/main/assets/divider.svg?v=6191585c" width="100%"/>
 
-<a href="https://profile.codersrank.io/user/youhide"><img alt="CodersRank: worldwide position and language rankings" src="https://raw.githubusercontent.com/youhide/youhide/main/assets/codersrank.svg?v=dd80b690" width="100%"/></a>
+<a href="https://profile.codersrank.io/user/youhide"><img alt="CodersRank: worldwide position and language rankings" src="https://raw.githubusercontent.com/youhide/youhide/main/assets/codersrank.svg?v=28fd5185" width="100%"/></a>
 
 <img alt="" src="https://raw.githubusercontent.com/youhide/youhide/main/assets/divider.svg?v=6191585c" width="100%"/>
 
-<img alt="GitHub stats: public contributions, current and longest streak, public repos, stars earned, contribution graph and top languages" src="https://raw.githubusercontent.com/youhide/youhide/main/assets/stats.svg?v=b695bd46" width="100%"/>
+<img alt="GitHub stats: public contributions, current and longest streak, public repos, stars earned, contribution graph and top languages" src="https://raw.githubusercontent.com/youhide/youhide/main/assets/stats.svg?v=49501df3" width="100%"/>
 
 <img alt="" src="https://raw.githubusercontent.com/youhide/youhide/main/assets/divider.svg?v=6191585c" width="100%"/>
 
