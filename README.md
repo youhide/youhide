@@ -14,42 +14,47 @@
 
 <img alt="" src="https://raw.githubusercontent.com/youhide/youhide/main/assets/divider.svg?v=6191585c" width="100%"/>
 
-<img alt="Featured projects" src="https://raw.githubusercontent.com/youhide/youhide/main/assets/labels/projects.svg?v=ead13b76" width="100%"/>
+<img alt="About me: Keeper of Ancient Scripts, Londrina Brazil. By day clusters at scale, GitOps workflows and Infrastructure as Code; by night tools in Go and Rust, homelab experiments, retro gaming and automation" src="https://raw.githubusercontent.com/youhide/youhide/main/assets/about.svg?v=2df55f4f" width="100%"/>
+
+<img alt="" src="https://raw.githubusercontent.com/youhide/youhide/main/assets/divider.svg?v=6191585c" width="100%"/>
+
+<img alt="Things I have built" src="https://raw.githubusercontent.com/youhide/youhide/main/assets/labels/projects.svg?v=d74c23b0" width="100%"/>
 
 <a href="https://github.com/youhide/hideCore"><img alt="hideCore (Rust · GPUI) — Native management of Docker containers and Linux machines on macOS, Linux and Windows" src="https://raw.githubusercontent.com/youhide/youhide/main/assets/projects/hidecore.svg?v=fca04094" width="100%"/></a>
 
 <a href="https://github.com/youhide/hideTerm"><img alt="hideTerm (Rust · GPUI) — GPU-rendered terminal for macOS, Windows and Linux, with tabs, splits and profiles" src="https://raw.githubusercontent.com/youhide/youhide/main/assets/projects/hideterm.svg?v=31c55097" width="100%"/></a>
 
-<img alt="" src="https://raw.githubusercontent.com/youhide/youhide/main/assets/divider.svg?v=6191585c" width="100%"/>
+<a href="https://github.com/youhide/hideOS"><img alt="hideOS (Rust) — A sealed, image-based Linux workstation OS built from source, with oxinit as PID 1" src="https://raw.githubusercontent.com/youhide/youhide/main/assets/projects/hideos.svg?v=0b941455" width="100%"/></a>
 
-<img alt="About me: Keeper of Ancient Scripts, Londrina Brazil. By day clusters at scale, GitOps workflows and Infrastructure as Code; by night tools in Go and Rust, homelab experiments, retro gaming and automation" src="https://raw.githubusercontent.com/youhide/youhide/main/assets/about.svg?v=2df55f4f" width="100%"/>
+<a href="https://github.com/youhide/hideGit"><img alt="hideGit (Rust) — Native Git client for macOS, Windows and Linux, with line-level commits and PR alerts" src="https://raw.githubusercontent.com/youhide/youhide/main/assets/projects/hidegit.svg?v=48eaf703" width="100%"/></a>
 
-<img alt="" src="https://raw.githubusercontent.com/youhide/youhide/main/assets/divider.svg?v=6191585c" width="100%"/>
+<a href="https://github.com/youhide/oxinit"><img alt="oxinit (Rust) — A service manager and PID 1 for Linux — TOML units, no panic, no async runtime (pre-alpha)" src="https://raw.githubusercontent.com/youhide/youhide/main/assets/projects/oxinit.svg?v=322de102" width="100%"/></a>
 
-### Systems and developer tools
+<a href="https://github.com/youhide/hideBoot"><img alt="hideBoot (Rust) — A UEFI boot manager with boot counting and automatic fallback" src="https://raw.githubusercontent.com/youhide/youhide/main/assets/projects/hideboot.svg?v=c1e4f808" width="100%"/></a>
 
-- [**hideOS**](https://github.com/youhide/hideOS) — Sealed, image-based Linux workstation built from source, with oxinit as PID 1.
-- [**hideGit**](https://github.com/youhide/hideGit) — Native cross-platform Git client with line-level commits and pull request alerts.
-- [**oxinit**](https://github.com/youhide/oxinit) — Linux service manager and PID 1 in Rust.
-- [**hideBoot**](https://github.com/youhide/hideBoot) — UEFI boot manager with boot counting and automatic fallback.
-- [**hidePass**](https://github.com/youhide/hidePass) — Pass-compatible password manager in Rust.
-- [**hideDot**](https://github.com/youhide/hideDot) — Dotfiles manager for symlinks, Git repositories and shell hooks.
-- [**hideTop**](https://github.com/youhide/hideTop) — Terminal system monitor with CPU, memory and Apple Silicon GPU metrics.
-- [**Homebrew tap**](https://github.com/youhide/homebrew-tap) — Homebrew packages for my tools.
+<a href="https://github.com/youhide/OpenShard"><img alt="OpenShard (Rust) — Modern open-source MMORPG server engine, compatible with classic Ultima Online clients" src="https://raw.githubusercontent.com/youhide/youhide/main/assets/projects/openshard.svg?v=0e737d4d" width="100%"/></a>
 
-### Games, hardware and research
+<a href="https://github.com/youhide/FPGALab"><img alt="FPGALab (SystemVerilog · Rust) — Research into deterministic FPGA cores, hardware-native rollback and network synchronization" src="https://raw.githubusercontent.com/youhide/youhide/main/assets/projects/fpgalab.svg?v=89697a84" width="100%"/></a>
 
-- [**OpenShard**](https://github.com/youhide/OpenShard) — An MMORPG server engine in Rust compatible with the classic Ultima Online protocol.
-- [**FPGALab**](https://github.com/youhide/FPGALab) — FPGA research into deterministic cores, native rollback and network synchronization through reproducible experiments.
-- [**SummerLink**](https://github.com/youhide/SummerLink) — Experimental ESP32-S3 USB-host bridge for SummerCart64, designed for input-only multiplayer on original Nintendo 64 hardware. Physical validation is pending.
+<a href="https://github.com/youhide/SummerLink"><img alt="SummerLink (ESP32-S3 · C · Rust) — SummerCart64 Wi-Fi bridge for input-only N64 multiplayer (hardware testing pending)" src="https://raw.githubusercontent.com/youhide/youhide/main/assets/projects/summerlink.svg?v=fd362935" width="100%"/></a>
 
-### Infrastructure and other projects
+<a href="https://github.com/youhide/ChainChaos"><img alt="ChainChaos (Rust) — Blockchain-aware JSON-RPC chaos testing proxy for EVM applications" src="https://raw.githubusercontent.com/youhide/youhide/main/assets/projects/chainchaos.svg?v=c4c07f1d" width="100%"/></a>
 
-- [**hideForming**](https://github.com/youhide/hideForming) — Homelab infrastructure as code.
-- [**ChainChaos**](https://github.com/youhide/ChainChaos) — JSON-RPC chaos-testing proxy for EVM applications.
-- [**theShortener**](https://github.com/youhide/theShortener) — SHA-256 and Base62 string shortener as a native Node.js addon.
-- [**hideGrowLegacy**](https://github.com/youhide/hideGrowLegacy) — ESP32 environmental monitoring with HomeKit.
-- [**vagas.tec.br**](https://github.com/youhide/vagas.tec.br) — Tech job board for the Brazilian market.
+<a href="https://github.com/youhide/hidePass"><img alt="hidePass (Rust) — A pass-compatible password manager — same store, same GPG keys, more features" src="https://raw.githubusercontent.com/youhide/youhide/main/assets/projects/hidepass.svg?v=42aefdd4" width="100%"/></a>
+
+<a href="https://github.com/youhide/hideDot"><img alt="hideDot (Go) — Blazing fast dotfiles manager — symlinks, git repo cloning and shell hooks from one YAML" src="https://raw.githubusercontent.com/youhide/youhide/main/assets/projects/hidedot.svg?v=4a86d4fc" width="100%"/></a>
+
+<a href="https://github.com/youhide/homebrew-tap"><img alt="homebrew-tap (Ruby · Homebrew) — Homebrew tap for my tools — brew tap youhide/tap" src="https://raw.githubusercontent.com/youhide/youhide/main/assets/projects/homebrew-tap.svg?v=b049dd3c" width="100%"/></a>
+
+<a href="https://github.com/youhide/hideTop"><img alt="hideTop (Go) — Terminal system monitor: CPU, memory, Apple Silicon GPU metrics and energy impact" src="https://raw.githubusercontent.com/youhide/youhide/main/assets/projects/hidetop.svg?v=62d76cf6" width="100%"/></a>
+
+<a href="https://github.com/youhide/hideForming"><img alt="hideForming (HCL) — The whole homelab as Infrastructure as Code" src="https://raw.githubusercontent.com/youhide/youhide/main/assets/projects/hideforming.svg?v=152a446b" width="100%"/></a>
+
+<a href="https://github.com/youhide/theShortener"><img alt="theShortener (C++ · Node) — SHA-256 + Base62 string shortener as a native Node.js addon" src="https://raw.githubusercontent.com/youhide/youhide/main/assets/projects/theshortener.svg?v=3df40023" width="100%"/></a>
+
+<a href="https://github.com/youhide/hideGrowLegacy"><img alt="hideGrowLegacy (C) — ESP32 environmental monitoring with HomeKit — pH, temperature and CO₂" src="https://raw.githubusercontent.com/youhide/youhide/main/assets/projects/hidegrowlegacy.svg?v=820253dc" width="100%"/></a>
+
+<a href="https://github.com/youhide/vagas.tec.br"><img alt="vagas.tec.br (TypeScript) — Mural de vagas em tecnologia focado no mercado brasileiro" src="https://raw.githubusercontent.com/youhide/youhide/main/assets/projects/vagas.tec.br.svg?v=e2a0e56b" width="100%"/></a>
 
 <img alt="" src="https://raw.githubusercontent.com/youhide/youhide/main/assets/divider.svg?v=6191585c" width="100%"/>
 

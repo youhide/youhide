@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Render clickable cards for the featured projects and organizations.
+"""Render one clickable card per project and per org.
 
 Each card is its own SVG so the README can wrap it in its own <a>: an SVG
 served through <img> has no clickable regions, so one file per row is what
@@ -20,14 +20,46 @@ import svg  # noqa: E402
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 API = "https://api.github.com/graphql"
 
-# The README highlights these two projects. The remaining repositories have
-# compact text links in the README, without recurring star-count lookups.
+# Keep the first four projects together at the top of the profile.
+# Every project uses the same terminal card presentation.
 # slug, display name, stack, one-line description
 PROJECTS = [
     ("youhide/hideCore", "hideCore", "Rust · GPUI",
      "Native management of Docker containers and Linux machines on macOS, Linux and Windows"),
     ("youhide/hideTerm", "hideTerm", "Rust · GPUI",
      "GPU-rendered terminal for macOS, Windows and Linux, with tabs, splits and profiles"),
+    ("youhide/hideOS", "hideOS", "Rust",
+     "A sealed, image-based Linux workstation OS built from source, with oxinit as PID 1"),
+    ("youhide/hideGit", "hideGit", "Rust",
+     "Native Git client for macOS, Windows and Linux, with line-level commits and PR alerts"),
+    ("youhide/oxinit", "oxinit", "Rust",
+     "A service manager and PID 1 for Linux — TOML units, no panic, no async runtime (pre-alpha)"),
+    ("youhide/hideBoot", "hideBoot", "Rust",
+     "A UEFI boot manager with boot counting and automatic fallback"),
+    ("youhide/OpenShard", "OpenShard", "Rust",
+     "Modern open-source MMORPG server engine, compatible with classic Ultima Online clients"),
+    ("youhide/FPGALab", "FPGALab", "SystemVerilog · Rust",
+     "Research into deterministic FPGA cores, hardware-native rollback and network synchronization"),
+    ("youhide/SummerLink", "SummerLink", "ESP32-S3 · C · Rust",
+     "SummerCart64 Wi-Fi bridge for input-only N64 multiplayer (hardware testing pending)"),
+    ("youhide/ChainChaos", "ChainChaos", "Rust",
+     "Blockchain-aware JSON-RPC chaos testing proxy for EVM applications"),
+    ("youhide/hidePass", "hidePass", "Rust",
+     "A pass-compatible password manager — same store, same GPG keys, more features"),
+    ("youhide/hideDot", "hideDot", "Go",
+     "Blazing fast dotfiles manager — symlinks, git repo cloning and shell hooks from one YAML"),
+    ("youhide/homebrew-tap", "homebrew-tap", "Ruby · Homebrew",
+     "Homebrew tap for my tools — brew tap youhide/tap"),
+    ("youhide/hideTop", "hideTop", "Go",
+     "Terminal system monitor: CPU, memory, Apple Silicon GPU metrics and energy impact"),
+    ("youhide/hideForming", "hideForming", "HCL",
+     "The whole homelab as Infrastructure as Code"),
+    ("youhide/theShortener", "theShortener", "C++ · Node",
+     "SHA-256 + Base62 string shortener as a native Node.js addon"),
+    ("youhide/hideGrowLegacy", "hideGrowLegacy", "C",
+     "ESP32 environmental monitoring with HomeKit — pH, temperature and CO₂"),
+    ("youhide/vagas.tec.br", "vagas.tec.br", "TypeScript",
+     "Mural de vagas em tecnologia focado no mercado brasileiro"),
 ]
 
 LOGO_X, LOGO_W = 48, 210   # shared logo column; logo and handle both centre on it
@@ -194,7 +226,7 @@ def main():
     for org in ORGS:
         write(f"assets/building/{org['file']}.svg", org_card(org, stars))
 
-    write("assets/labels/projects.svg", svg.label_strip("youhide@homelab: ~/projects --featured"))
+    write("assets/labels/projects.svg", svg.label_strip("youhide@homelab: ~/projects"))
     write("assets/labels/building.svg", svg.label_strip("youhide@homelab: ~/where-i-build"))
 
     print(f"wrote {len(PROJECTS)} project cards, {len(ORGS)} org cards, 2 labels")
