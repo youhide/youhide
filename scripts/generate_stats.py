@@ -103,6 +103,8 @@ def fetch(tok):
     created = datetime.fromisoformat(user["createdAt"].replace("Z", "+00:00"))
 
     repos = user["repositories"]
+    if repos["totalCount"] != len(repos["nodes"]):
+        die("repository list is incomplete — refusing partial star and language totals")
     langs, stars = Counter(), 0
     colors = {}
     for node in repos["nodes"]:
@@ -243,8 +245,8 @@ def tiles(stats, total, current, longest):
         (human(total), "public contributions"),
         (human(current), "current streak"),
         (human(longest), "longest streak"),
-        (human(stats["repos"]), "public repos"),
-        (human(stats["stars"]), "stars earned"),
+        (human(stats["repos"]), "own non-fork repos"),
+        (human(stats["stars"]), "stars on own repos"),
     ]
     accents = [PURPLE, GREEN, ORANGE, CYAN, YELLOW]
     inner = W - 2 * PAD
@@ -300,10 +302,11 @@ def languages(langs, colors, x, y, w):
 def render(stats):
     total, current, longest = streaks(stats["days"], stats["today"])
     series, labels = weekly_series(stats["days"], stats["today"])
-    years = stats["today"].year - stats["created"].year
+    today, joined = stats["today"], stats["created"].date()
+    years = today.year - joined.year - ((today.month, today.day) < (joined.month, joined.day))
     stamp = stats["today"].isoformat()
 
-    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" role="img" aria-label="GitHub stats for {esc(LOGIN)}: {human(total)} public contributions, {current} day current streak, {longest} day longest streak, {stats['repos']} public repos, {stats['stars']} stars">
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" role="img" aria-label="GitHub stats for {esc(LOGIN)}: {human(total)} public contributions, {current} day current streak, {longest} day longest streak, {stats['repos']} owned public non-fork repos, {stats['stars']} stars on those repos">
   <defs>
     <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0%" stop-color="{PURPLE}"/>
@@ -338,7 +341,7 @@ def render(stats):
     <text x="{PAD}" y="238" font-size="13" fill="{COMMENT}">// contributions · last 12 months</text>
     {chart(series, labels, PAD, 252, W - 2 * PAD, 130)}
 
-    <text x="{PAD}" y="434" font-size="13" fill="{COMMENT}">// top languages · averaged across {stats['repos']} public repos</text>
+    <text x="{PAD}" y="434" font-size="13" fill="{COMMENT}">// language mix · each public non-fork repo with language data has equal weight</text>
     {languages(stats['langs'], stats['colors'], PAD, 448, W - 2 * PAD)}
 
     <text x="{PAD}" y="534" font-size="13" fill="{COMMENT}"># generated {stamp} · {years} years on GitHub · public data only</text>
