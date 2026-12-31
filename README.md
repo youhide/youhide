@@ -20,13 +20,13 @@
 
 <img alt="Things I have built" src="https://raw.githubusercontent.com/youhide/youhide/main/assets/labels/projects.svg?v=d74c23b0" width="100%"/>
 
-<a href="https://github.com/youhide/hideCore"><img alt="hideCore (Rust · GPUI) — Native management of Docker containers and Linux machines on macOS, Linux and Windows" src="https://raw.githubusercontent.com/youhide/youhide/main/assets/projects/hidecore.svg?v=fca04094" width="100%"/></a>
+<a href="https://github.com/youhide/hideCore"><img alt="hideCore (Rust · GPUI) — Native management of Docker containers and Linux machines on macOS, Linux and Windows" src="https://raw.githubusercontent.com/youhide/youhide/main/assets/projects/hidecore.svg?v=8a65dbf1" width="100%"/></a>
 
 <a href="https://github.com/youhide/hideTerm"><img alt="hideTerm (Rust · GPUI) — GPU-rendered terminal for macOS, Windows and Linux, with tabs, splits and profiles" src="https://raw.githubusercontent.com/youhide/youhide/main/assets/projects/hideterm.svg?v=31c55097" width="100%"/></a>
 
 <a href="https://github.com/youhide/hideOS"><img alt="hideOS (Rust) — A sealed, image-based Linux workstation OS built from source, with oxinit as PID 1" src="https://raw.githubusercontent.com/youhide/youhide/main/assets/projects/hideos.svg?v=0b941455" width="100%"/></a>
 
-<a href="https://github.com/youhide/hideGit"><img alt="hideGit (Rust) — Native Git client for macOS, Windows and Linux, with line-level commits and PR alerts" src="https://raw.githubusercontent.com/youhide/youhide/main/assets/projects/hidegit.svg?v=48eaf703" width="100%"/></a>
+<a href="https://github.com/youhide/hideGit"><img alt="hideGit (Rust) — Native Git client for macOS, Windows and Linux, with line-level commits and PR alerts" src="https://raw.githubusercontent.com/youhide/youhide/main/assets/projects/hidegit.svg?v=5b8be196" width="100%"/></a>
 
 <a href="https://github.com/youhide/oxinit"><img alt="oxinit (Rust) — A service manager and PID 1 for Linux — TOML units, no panic, no async runtime (pre-alpha)" src="https://raw.githubusercontent.com/youhide/youhide/main/assets/projects/oxinit.svg?v=322de102" width="100%"/></a>
 
@@ -70,15 +70,15 @@
 
 <img alt="" src="https://raw.githubusercontent.com/youhide/youhide/main/assets/divider.svg?v=6191585c" width="100%"/>
 
-<img alt="CodersRank technology activity scores — third-party metrics, not independent skill ratings" src="https://raw.githubusercontent.com/youhide/youhide/main/assets/detected.svg?v=9f87137b" width="100%"/>
+<img alt="CodersRank technology activity scores — third-party metrics, not independent skill ratings" src="https://raw.githubusercontent.com/youhide/youhide/main/assets/detected.svg?v=45afe90e" width="100%"/>
 
 <img alt="" src="https://raw.githubusercontent.com/youhide/youhide/main/assets/divider.svg?v=6191585c" width="100%"/>
 
-<a href="https://profile.codersrank.io/user/youhide"><img alt="CodersRank: worldwide position and language rankings" src="https://raw.githubusercontent.com/youhide/youhide/main/assets/codersrank.svg?v=5313abb9" width="100%"/></a>
+<a href="https://profile.codersrank.io/user/youhide"><img alt="CodersRank: worldwide position and language rankings" src="https://raw.githubusercontent.com/youhide/youhide/main/assets/codersrank.svg?v=add667a7" width="100%"/></a>
 
 <img alt="" src="https://raw.githubusercontent.com/youhide/youhide/main/assets/divider.svg?v=6191585c" width="100%"/>
 
-<img alt="GitHub stats: public contributions, streaks, owned public non-fork repositories and their stars, contribution graph and repository-weighted language mix" src="https://raw.githubusercontent.com/youhide/youhide/main/assets/stats.svg?v=7028b9fa" width="100%"/>
+<img alt="GitHub stats: public contributions, streaks, owned public non-fork repositories and their stars, contribution graph and repository-weighted language mix" src="https://raw.githubusercontent.com/youhide/youhide/main/assets/stats.svg?v=5609f1c8" width="100%"/>
 
 <img alt="" src="https://raw.githubusercontent.com/youhide/youhide/main/assets/divider.svg?v=6191585c" width="100%"/>
 
